@@ -202,7 +202,7 @@ if navigation in ["Home"]:
 
     st.title("Welcome!")
   
-    st.image("images/dealership.jpg", width = 970)
+    st.image("dealership.jpg", width = 970)
 
 
     st.divider()
